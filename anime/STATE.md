@@ -1,5 +1,5 @@
 # ANIME: @chequethetime (main) + @stayvyxed current state
-Updated 2026-12-01 by cloud (v25: Horimiya file). Tags: [V] Vyx, [L] local, [C] cloud, [est] estimate. Cap 6,000 bytes; overwrite.
+Updated 2026-12-02 by local (v26: Blue Lock). Tags: [V] Vyx, [L] local, [C] cloud, [est] estimate. Cap 6,000 bytes; overwrite.
 
 ## 1. Accounts [V 16 Nov unless tagged]
 | | @stayvyxed | @chequethetime |
@@ -35,8 +35,8 @@ Updated 2026-12-01 by cloud (v25: Horimiya file). Tags: [V] Vyx, [L] local, [C] 
 
 ## 3. Recommendation now
 - **Drop the ≥6 s watch target** [proposed 1 Dec]: FB 3.8K at 4.4 s. Read early shares (§2.4); the lever is the pick (search bullet).
-- **Next [18 Nov]: Maomao × Jinshi**. 2nd show: Fruits Basket (27 Nov; `research/show-pick-2026-11-20.md`). Audio: sasa's AHR "and when i hold you in my arms" (4.55×, unused by us); Feb replay needs S3's new ep, not S1. `research/audio-maomao-2026-11-18.md`.
-- **Thirst traps: adult characters only.** Teens stay sweet, not sensual (Maomao 17, YLIA leads 14 [fan sources]); TikTok removes content sexualising minors, animated too [web].
+- **Now: Blue Lock** [V 2 Dec: search +380%]: audio lana's "this song reminds me of him" (12 uses in 8 h); big views go to flow edits. `research/audio-bluelock-2026-12-02.md`. **Queued [18 Nov]:** Maomao × Jinshi (`research/audio-maomao-2026-11-18.md`).
+- **Thirst traps: adult characters only.** Teens stay sweet, not sensual (Maomao 17, YLIA leads 14, Blue Lock ~16–18 [fan sources]); TikTok removes content sexualising minors, animated too [web].
 - **Export 1080, no 4K upscaling** (§2.3).
 - **Parked:** collabs [V 17 Nov].
 - **Pick characters people search edits of** [proposed 23 Nov]: Choso, Shinji tails = "<name> edit" searches (§2.5). Full name + both show titles (§2.6). Brings views, few follows (§2.7).
