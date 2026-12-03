@@ -24,6 +24,13 @@
 - Credit: "ac @itoshiholiic".
 - **File [L 3 Dec 01:00 UTC]:** `audio/2026-12-02/01 original sound by lana ☽ 7714745640823114509.mp3` (17.3 s, mp3 128 kbps, 270 KB), taken from the sound's playUrl on its TikTok sound page in the pane. The sound had 13 uses by then. Still add the sound in the app when posting.
 
+## Character [proposed 3 Dec]: Nagi Seishiro
+- lana's post is a **Rin Itoshi** edit [L 3 Dec: grid cover; the account posts Rin edits under the same caption, e.g. 6 Jul 2025].
+- Nagi has 5 of the 12 big Blue Lock posts since 9 Nov (42K–516K) [search]. Not Rin, so ours won't sit next to the same character on the sound page.
+- He's 17 [fan sources], so make it a look/sweet edit, not a thirst trap.
+- Caption: full name + show (STATE §2.6), e.g. "nagi seishiro edit … ac @itoshiholiic #nagiseishiro #nagi #bluelock #bluelockedit".
+- Second choice: Isagi (4 of 12, up to 1.1M), but his big posts look like flow edits [est].
+
 ## Alternative: kanv's "close to you"
 - Sound: https://www.tiktok.com/music/original-sound-7605619646742055702 (@v1kanv's Rin edit, #pinkpantheress, 11 Feb 2026).
 - 190.6K plays; likes 15.9%, shares 2.3%, saves 5.1%. Spotify (TikTok's match): 6CBurTHmYJhIcDD72Qgjnm.
