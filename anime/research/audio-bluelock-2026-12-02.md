@@ -22,6 +22,7 @@
 - Why: it's fresh and spreading in Blue Lock edits during the surge. The caption reads romantic, so it suits a sweet edit. No other sound stood out on Blue Lock jugg posts this month: the 4 remakes on sasa's audio got 2.7–7.9K. Not used by any of our accounts or the tracked editors.
 - Risks: one post, under a day old. The sound page will be crowded with Blue Lock edits. Lyrics not checked: listen first.
 - Credit: "ac @itoshiholiic".
+- **File [L 3 Dec 01:00 UTC]:** `audio/2026-12-02/01 original sound by lana ☽ 7714745640823114509.mp3` (17.3 s, mp3 128 kbps, 270 KB), taken from the sound's playUrl on its TikTok sound page in the pane. The sound had 13 uses by then. Still add the sound in the app when posting.
 
 ## Alternative: kanv's "close to you"
 - Sound: https://www.tiktok.com/music/original-sound-7605619646742055702 (@v1kanv's Rin edit, #pinkpantheress, 11 Feb 2026).
