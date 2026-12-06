@@ -1,15 +1,15 @@
-# ANIME: @chequethetime (main) + @stayvyxed current state
-Updated 2026-12-02 by local (v26: Blue Lock). Tags: [V] Vyx, [L] local, [C] cloud, [est] estimate. Cap 6,000 bytes; overwrite.
+# ANIME: @lostmycheck (was @chequethetime; main) + @stayvyxed state
+Updated 2026-12-06 by local (rename, numbers). Tags: [V] Vyx, [L] local, [C] cloud, [est] estimate. Cap 6,000 bytes; overwrite.
 
 ## 1. Accounts [V 16 Nov unless tagged]
-| | @stayvyxed | @chequethetime |
+| | @stayvyxed | @lostmycheck |
 |---|---|---|
 | Role | oldest, largest; formal cinematic edits | jugg + "tiktok style" edits (Niche below) |
 | Effort | month(s) per edit, months between posts | hour(s) per edit |
 | Goal | keep growing; never get shadowbanned | 1K followers by summer 2027, or drop it |
-| Followers [C pull] | 7,477 (28 Nov) | 95; median 1,035 (1 Dec) |
+| Followers [pull] | 7,477 (28 Nov) | 103; median 1,039 (6 Dec) |
 | Best 2026 | JJK 657K (15 Jan) | Choso 8.8K (14 Feb) |
-| Latest | Black Clover 945 (9 Nov) | Horimiya 362 (30 Nov, 13 h); Fruits Basket (FB) 3.8K (87 h); Kimi ni Todoke (KnT) 2.3K |
+| Latest | Black Clover 945 (9 Nov) | Horimiya 2.0K (30 Nov); Fruits Basket (FB) 8.0K; Kimi ni Todoke (KnT) 2.6K |
 - **Niche [V 16 Nov]:** "jugg" and "tiktok style" edits, mostly romance and/or thirst traps of popular characters. Both aim to feel sensual, intimate or personal.
   - **sasa jugg** (@smokinsasa7, @.sadaqatt): R&B song + soft shakes and blur transitions, on a character's look or a relationship (nearly always a couple).
   - **tiktok style** (@zrivvn): 1080×1080 edit of one character, slow transitions, soft blur flicker.

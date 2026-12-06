@@ -1,6 +1,7 @@
 # Vyx's TikTok accounts: read first (loaded in every local and cloud session)
 
 **Mains [V 26 Nov]: @chequethetime and @duskism** (anime). @stayvyxed wasn't named a main; its role stays as it was until Vyx says otherwise. Current state: @anime/STATE.md (@chequethetime, @stayvyxed) and @accounts.md (every account at a glance, plus the @duskism notes).
+**Renamed [V 6 Dec]: @chequethetime is now @lostmycheck** (same account: created 9 Feb 2026, all earlier posts kept; handle changed 5 Dec 15:04 UTC [L 6 Dec profile page]). Read every "@chequethetime" in the docs as @lostmycheck. Scripts and routine prompts that still say `chequethetime`: use `lostmycheck` instead. The old handle can be claimed by anyone [third-party guides], so never pull it: it could return a stranger's account. Old data files keep the name `chequethetime_*`; the first pull under the new handle writes `lostmycheck_*`.
 **Scenery dropped [V 26 Nov]:** @papercheques and @sylvanism_ are no longer worked on. Vyx: move completely away from the nature stuff. Don't plan, source, post, pull or analyse for them. MASTER.md and the other scenery files (see Files) are frozen history: search them, don't update them or plan from them.
 
 ## Who / how to work
@@ -15,7 +16,7 @@
 ## Accounts (Vyx, 16 Nov; @duskism 18 Nov; mains and scenery drop 26 Nov)
 | Account | What | Notes live in | Hard rules |
 |---|---|---|---|
-| @chequethetime | **main**; anime edits, simpler; the test lab | `anime/STATE.md` | 1, 3, 4 |
+| @lostmycheck (was @chequethetime) | **main**; anime edits, simpler; the test lab | `anime/STATE.md` | 1, 3, 4 |
 | @duskism | **main**; stretched, chopped aesthetic anime compilations; new 18 Nov, first post 20 Nov | `accounts.md` | 1, 3, 4 |
 | @stayvyxed | anime edits (Vyx in AE), oldest/largest; has a hate-speech warning; not named a main | `anime/STATE.md` | 1, 3, 4 |
 Dropped: @papercheques and @sylvanism_ (scenery, 26 Nov; rule 3 still covers them while they're up), @starzarchive1 (16 Nov). A clip goes on one account only (duplicate matching).
@@ -39,7 +40,7 @@ Vyx never reopens a finished session. Each new session starts from this file (it
 - **Local (Vyx's PC, D:\cheques):** the video files, After Effects, ffmpeg and the PowerShell tools. Python runs here (checked 12 Nov), but TikTok blocks its requests from this IP; pull our post list in the browser pane instead. The pane is signed in to TikTok as @papercheques (seen 16 Nov). Profile headers load there, but grids and follow lists don't. (The Douyin login was only for scenery sourcing.)
 - **Cloud (Claude Code on the web, this repo):** public TikTok data pulls, Python/numpy models and scheduled refreshes. It has no video files.
 - **The repo is the bridge.** Video files never go in it (see .gitignore).
-- **Weekly routine** "papercheques weekly analysis": Saturdays 13:00 UTC (8 AM EST / 9 AM EDT), Sonnet 5.5, environment "Hi". New scope (Vyx, 26 Nov): pull @stayvyxed, @chequethetime and @duskism, then `account_stats.py` fills the numbers in `accounts.md`; pull the tracked anime editors @smokinsasa7, @.sadaqatt and @zrivvn, and `refs_report.py` writes `anime/refs.md`; push to main. Claude can't edit this routine: the new prompt waits in `docs/weekly-routine-prompt.md` for Vyx to paste. **Until then its stored prompt still lists the scenery jobs. A run that reads this: skip rival-analyst, self-analyst and editor, leave MASTER.md alone, and leave @papercheques and @sylvanism_ out of every pull and scoreboard (Vyx, 26 Nov).** Manage it at https://claude.ai/code/routines/trig_01MAPoQSqFEPnTD3oJKjA9sL
+- **Weekly routine** "papercheques weekly analysis": Saturdays 13:00 UTC (8 AM EST / 9 AM EDT), Sonnet 5.5, environment "Hi". New scope (Vyx, 26 Nov): pull @stayvyxed, @lostmycheck (was @chequethetime) and @duskism, then `account_stats.py` fills the numbers in `accounts.md`; pull the tracked anime editors @smokinsasa7, @.sadaqatt and @zrivvn, and `refs_report.py` writes `anime/refs.md`; push to main. Claude can't edit this routine: the new prompt waits in `docs/weekly-routine-prompt.md` for Vyx to paste. **Until then its stored prompt still lists the scenery jobs. A run that reads this: skip rival-analyst, self-analyst and editor, leave MASTER.md alone, and leave @papercheques and @sylvanism_ out of every pull and scoreboard (Vyx, 26 Nov).** Manage it at https://claude.ai/code/routines/trig_01MAPoQSqFEPnTD3oJKjA9sL
 - **Sounds routine** "papercheques Monday sounds" (trig_0189VersqgMcRxDuSeYsJjNg): **disabled 26 Nov.** It only tracked the scenery network's sounds. Its standing session (session_01L4My9cu3ULGtA7VJQsKUK5) is idle. Output stays in `reports/sounds.md` and `research/data/sounds/`; commits starting "sounds:" are history. Manage it at https://claude.ai/code/routines/trig_0189VersqgMcRxDuSeYsJjNg
 - **Watch routine** (trig_012ygYS68kuGA2j5qZHckaTV): gone since 8 Nov. Data in `research/data/watch/` and `reports/watch.md`; commits starting "watch:" are history.
 
