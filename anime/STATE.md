@@ -1,5 +1,5 @@
 # ANIME: @lostmycheck (was @chequethetime; main) + @stayvyxed state
-Updated 2026-12-10 by cloud (FB wave 71.3K). Tags: [V] Vyx, [L] local, [C] cloud, [est] estimate. Cap 6,000 bytes; overwrite.
+Updated 2026-12-10 by cloud (FB wave, Blue Box gone). Tags: [V] Vyx, [L] local, [C] cloud, [est] estimate. Cap 6,000 bytes; overwrite.
 
 ## 1. Accounts [V 16 Nov unless tagged]
 | | @stayvyxed | @lostmycheck |
@@ -9,7 +9,7 @@ Updated 2026-12-10 by cloud (FB wave 71.3K). Tags: [V] Vyx, [L] local, [C] cloud
 | Goal | keep growing; never get shadowbanned | 1K followers by summer 2027, or drop it |
 | Followers [pull] | 7,477 (28 Nov) | 124; median 1,081 (10 Dec) |
 | Best 2026 | JJK 657K (15 Jan) | FB 71.3K (28 Nov) |
-| Latest | Black Clover 945 (9 Nov) | Blue Box (restricted); Horimiya 3.0K; Fruits Basket (FB) 71.3K; Kimi ni Todoke (KnT) 3.1K |
+| Latest | Black Clover 945 (9 Nov) | Blue Box (deleted); Horimiya 3.0K; Fruits Basket (FB) 71.3K; Kimi ni Todoke (KnT) 3.1K |
 - **Niche [V 16 Nov]:** "jugg" and "tiktok style" edits, mostly romance and/or thirst traps of popular characters. Both aim to feel sensual, intimate or personal.
   - **sasa jugg** (@smokinsasa7, @.sadaqatt): R&B song + soft shakes and blur transitions, on a character's look or a relationship (nearly always a couple).
   - **tiktok style** (@zrivvn): 1080×1080 edit of one character, slow transitions, soft blur flicker.
