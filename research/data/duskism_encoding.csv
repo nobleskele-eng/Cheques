@@ -1,5 +1,5 @@
 video_id,posted_utc,views,original_file_served,tiers,best_tier,best_tier_codec,best_tier_res,best_tier_fps,best_tier_kbps,default_kbps,tiktok_vq_score,source_quality_score,loudness,sound_title
-7710378142992534805,2026-11-20 22:05:13,237,True,0,,,,,,15560,,,,original sound - duskism
-7710833275207650581,2026-11-22 03:31:21,374,False,1,original_1080_0,h264,1080x1920,24,15814,15814,,,,original sound - duskism
-7713371974763826450,2026-11-28 23:42:53,1009,False,2,adapt_540_1,h265_hvc1,576x1024,24,462,356,63.74,77.451,-12.4,original sound
-7716366424377183495,2026-12-07 01:23:02,1600,False,3,adapt_lower_720_1,h265_hvc1,720x1280,24,283,197,61.55,74.321,-9.2,original sound
+7710378142992534805,2026-11-20 22:05:13,244,True,0,,,,,,15560,,,,original sound - duskism
+7710833275207650581,2026-11-22 03:31:21,378,True,0,,,,,,15814,,,,original sound - duskism
+7713371974763826450,2026-11-28 23:42:53,1153,False,2,adapt_540_1,h265_hvc1,576x1024,24,462,356,63.74,77.451,-12.4,original sound
+7716366424377183495,2026-12-07 01:23:02,2144,False,3,adapt_lower_720_1,h265_hvc1,720x1280,24,283,197,61.55,74.321,-9.2,original sound
