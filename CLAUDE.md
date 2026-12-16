@@ -45,10 +45,11 @@ Vyx never reopens a finished session. Each new session starts from this file (it
 - **Watch routine** (trig_012ygYS68kuGA2j5qZHckaTV): gone since 8 Nov. Data in `research/data/watch/` and `reports/watch.md`; commits starting "watch:" are history.
 
 ## Agents (`.claude/agents/`)
-All five are **retired (26 Nov)**: scout, gatekeeper, rival-analyst, self-analyst and editor were built for @papercheques and MASTER.md. Don't run them. Their files stay until Vyx OKs removing them. There are no anime agents yet.
+All five are **retired (26 Nov)**: scout, gatekeeper, rival-analyst, self-analyst and editor were built for @papercheques and MASTER.md. Don't run them. Their files stay until Vyx OKs removing them.
+**anime-scout** (16 Dec, cloud only): pulls the reference accounts in `anime/scout-watchlist.csv` (`scout_pull.py`), runs `anime_scout.py` (what beats each account's median: shows, characters, format, length, sounds) and writes picks to `anime/scout.md`, @duskism first. Spends vidIQ credits only with Vyx's OK in the launching prompt.
 
 ## Files
-**Live:** `anime/` @chequethetime + @stayvyxed (STATE.md, log.csv with Studio numbers, references.csv, refs.md weekly tracked-editor table, research/) · `accounts.md` every account at a glance + @duskism notes · `research/duskism-niche-2026-11-19.md` · `research/scripts/` (live: `pull_account.py`, `account_stats.py`, `refs_report.py`) · `research/data/<handle>_*.csv` · `docs/methods.md` §4–6 (Studio check, TikTok data pulls, stop signals) · `docs/weekly-routine-prompt.md`.
+**Live:** `anime/` @chequethetime + @stayvyxed (STATE.md, log.csv with Studio numbers, references.csv, refs.md weekly tracked-editor table, research/) · `accounts.md` every account at a glance + @duskism notes · `research/duskism-niche-2026-11-19.md` · `anime/scout.md`, `anime/scout-tables.md`, `anime/scout-watchlist.csv` (anime-scout output and its account list) · `research/scripts/` (live: `pull_account.py`, `account_stats.py`, `refs_report.py`, `scout_pull.py`, `anime_scout.py`) · `research/data/<handle>_*.csv` · `docs/methods.md` §4–6 (Studio check, TikTok data pulls, stop signals) · `docs/weekly-routine-prompt.md`.
 **Frozen scenery history (26 Nov):** `MASTER.md` · `log.csv` · `library/` · `docs/charm.md` · `docs/methods.md` §1–3 (Douyin) · `reports/` · `audio/` · `tools/` · `research/model/` and the scenery analyses in `research/` · `notes/project-notes.md` (to 21 Oct; search it, don't load it whole).
 
 ## Updating the state docs
