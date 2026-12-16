@@ -37,5 +37,5 @@ No pick (strike; ~1 post left in 2026 [V 17 Nov]).
 Dropped 6: off-lane @eri_beingreal (live-action memes), @animeonly_7 (K-pop), @sushi_chu04 (western shows); inactive @4k_anime, @bluddyed, @sjeiksf. Relabelled @qwertyajhg (square), @darenn_kunn, @noxad, @yruggl_. Only 3 active on-lane @duskism references.
 
 ## Needs Vyx
-1. @duskism format: square one-character (recommended), stretched + meme text, or keep stretched no-text?
+1. ~~@duskism format~~ Answered [V 16 Dec]: square one-character. Spec in accounts.md.
 2. vidIQ account discovery: 10 credits a call, 150 left (resets 14 Jan). OK to spend 20 on finding stretched/square anime accounts?

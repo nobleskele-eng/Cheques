@@ -17,7 +17,7 @@
 | Account | What | Notes live in | Hard rules |
 |---|---|---|---|
 | @lostmycheck (was @chequethetime) | **main**; anime edits, simpler; the test lab | `anime/STATE.md` | 1, 3, 4 |
-| @duskism | **main**; stretched, chopped aesthetic anime compilations; new 18 Nov, first post 20 Nov | `accounts.md` | 1, 3, 4 |
+| @duskism | **main**; square one-character anime edits, no on-screen text [V 16 Dec] (was stretched compilations); new 18 Nov, first post 20 Nov | `accounts.md` | 1, 3, 4 |
 | @stayvyxed | anime edits (Vyx in AE), oldest/largest; has a hate-speech warning; not named a main | `anime/STATE.md` | 1, 3, 4 |
 Dropped: @papercheques and @sylvanism_ (scenery, 26 Nov; rule 3 still covers them while they're up), @starzarchive1 (16 Nov). A clip goes on one account only (duplicate matching).
 
